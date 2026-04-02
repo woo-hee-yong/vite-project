@@ -70,4 +70,12 @@ export default defineConfig([
     },
   },
 ])
+
+
+■ 설치 초기단계
+npm install tailwindcss @tailwindcss/vite
+npm install -D @types/node
+npx shadcn@latest init
+Base > Nova     
+npm install zustand
 ```
